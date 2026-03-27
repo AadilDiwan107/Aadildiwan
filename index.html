@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aadil Diwan | Engineer</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap" rel="stylesheet">
+  
+  <style>
+    :root {
+      --primary: #6366f1;
+      --secondary: #a855f7;
+      --dark: #030712;
+      --glass: rgba(17, 24, 39, 0.7);
+      --border: rgba(255, 255, 255, 0.1);
+    }
+
+    body {
+      background-color: var(--dark);
+      color: #f3f4f6;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      margin: 0;
+      overflow-x: hidden;
+    }
+
+    /* ANIMATED MESH BACKGROUND */
+    .bg-mesh {
+      position: fixed;
+      top: 0; left: 0; width: 100%; height: 100%;
+      z-index: -1;
+      background: 
+        radial-gradient(at 0% 0%, rgba(99, 102, 241, 0.15) 0px, transparent 50%),
+        radial-gradient(at 100% 0%, rgba(168, 85, 247, 0.15) 0px, transparent 50%),
+        radial-gradient(at 100% 100%, rgba(99, 102, 241, 0.15) 0px, transparent 50%),
+        radial-gradient(at 0% 100%, rgba(168, 85, 247, 0.15) 0px, transparent 50%);
+    }
+
+    /* NAVIGATION */
+    .nav-pill-custom {
+      position: fixed;
+      bottom: 30px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--glass);
+      backdrop-filter: blur(12px);
+      padding: 10px 25px;
+      border-radius: 100px;
+      border: 1px solid var(--border);
+      z-index: 1000;
+      display: flex;
+      gap: 20px;
+    }
+    
+    .nav-pill-custom a {
+      color: #94a3b8;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+    
+    .nav-pill-custom a:hover { color: white; }
+
+    /* HERO SECTION */
+    .hero {
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .hero-tag {
+      background: rgba(99, 102, 241, 0.1);
+      color: var(--primary);
+      padding: 5px 15px;
+      border-radius: 20px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      border: 1px solid rgba(99, 102, 241, 0.2);
+    }
+
+    .hero h1 {
+      font-size: clamp(3.5rem, 10vw, 6rem);
+      font-weight: 800;
+      background: linear-gradient(to right, #fff, #94a3b8);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      letter-spacing: -3px;
+    }
+
+    /* BENTO GRID PROJECTS */
+    .bento-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      grid-auto-rows: 250px;
+      gap: 20px;
+    }
+
+    .bento-item {
+      background: var(--glass);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 30px;
+      transition: all 0.4s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .bento-item:hover {
+      transform: scale(0.98);
+      border-color: var(--primary);
+      background: rgba(17, 24, 39, 0.9);
+    }
+
+    .bento-item.large { grid-column: span 2; }
+    .bento-item.tall { grid-row: span 2; }
+
+    /* SKILLS PILLS */
+    .skill-badge {
+      background: var(--glass);
+      border: 1px solid var(--border);
+      padding: 15px 25px;
+      border-radius: 16px;
+      margin: 5px;
+      display: inline-block;
+      transition: 0.3s;
+    }
+
+    .skill-badge:hover {
+      background: var(--primary);
+      color: white;
+      transform: translateY(-5px);
+    }
+
+    /* SECTION TITLES */
+    .section-header {
+      margin-bottom: 50px;
+    }
+    
+    .section-header h2 {
+      font-weight: 800;
+      font-size: 2.5rem;
+    }
+
+    .btn-primary-custom {
+      background: white;
+      color: black;
+      padding: 12px 30px;
+      border-radius: 12px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .btn-primary-custom:hover {
+      background: var(--primary);
+      color: white;
+    }
+
+  </style>
+</head>
+<body>
+
+<div class="bg-mesh"></div>
+
+<nav class="nav-pill-custom">
+  <a href="#about">About</a>
+  <a href="#projects">Work</a>
+  <a href="#skills">Skills</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero container">
+  <div>
+    <span class="hero-tag">Available for 2026 Projects</span>
+    <h1>Aadil Diwan.</h1>
+    <p class="lead text-secondary mb-5">Crafting digital experiences at the intersection of <br> code and aesthetic perfection.</p>
+    <a href="#projects" class="btn-primary-custom">Explore My Work</a>
+  </div>
+</section>
+
+<section id="about" class="container py-5">
+  <div class="row align-items-center">
+    <div class="col-lg-6">
+      <div class="section-header">
+        <span class="text-primary fw-bold text-uppercase">The Developer</span>
+        <h2>Bridging complexity <br> with simplicity.</h2>
+      </div>
+      <p class="text-secondary" style="font-size: 1.1rem; line-height: 1.8;">
+        Currently pursuing my MCA at GTU, I’ve dedicated my journey to mastering the full-stack ecosystem. 
+        From my roots in VNSGU to building village-wide tourism portals, I focus on performance and "luxury tech" UI.
+      </p>
+    </div>
+    <div class="col-lg-5 offset-lg-1">
+       <div style="border: 1px solid var(--border); padding: 40px; border-radius: 30px; background: var(--glass);">
+          <h4 class="mb-4">Education Timeline</h4>
+          <ul class="list-unstyled">
+            <li class="mb-3"><strong>MCA</strong> — Gujarat Technological University</li>
+            <li class="mb-3"><strong>BCA</strong> — VNSGU University</li>
+            <li class="text-secondary">HSC & SSC Graduate</li>
+          </ul>
+       </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="container py-5">
+  <div class="section-header text-center">
+    <h2>Selected Artifacts</h2>
+  </div>
+  
+  <div class="bento-grid">
+    <div class="bento-item large">
+      <h3 class="mb-0">Harangam Tourism</h3>
+      <p class="text-secondary">Cultural Heritage Portal</p>
+      <a href="https://harangam.lovestoblog.com" target="_blank" class="stretched-link"></a>
+    </div>
+    
+    <div class="bento-item">
+      <h3>Fluxly</h3>
+      <p class="text-secondary">Social Hub</p>
+      <a href="https://fluxly.page.gd" target="_blank" class="stretched-link"></a>
+    </div>
+    
+    <div class="bento-item">
+      <h3>Coupons</h3>
+      <p class="text-secondary">Reward Logic</p>
+    </div>
+    
+    <div class="bento-item large">
+      <h3 class="text-primary">15 Days Challenge</h3>
+      <p>A journey through 15 unique builds.</p>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="container py-5 text-center">
+  <div class="section-header">
+    <h2>Technical Stack</h2>
+  </div>
+  <div class="skill-badge">HTML5</div>
+  <div class="skill-badge">CSS3 & SCSS</div>
+  <div class="skill-badge">JavaScript (ES6+)</div>
+  <div class="skill-badge">React.js</div>
+  <div class="skill-badge">PHP / MySQL</div>
+  <div class="skill-badge">MongoDB</div>
+  <div class="skill-badge">Git / GitHub</div>
+</section>
+
+<footer id="contact" class="container py-5 mt-5 border-top border-secondary border-opacity-25">
+  <div class="row">
+    <div class="col-md-6">
+      <h2>Let’s start a conversation.</h2>
+      <p class="text-secondary mt-3">Email: aadildiwan@example.com <br> Mobile: +91 7016951138</p>
+    </div>
+    <div class="col-md-6 text-md-end">
+      <a href="https://github.com/AadilDiwan107" class="btn-primary-custom">GitHub</a>
+    </div>
+  </div>
+  <p class="mt-5 text-center text-secondary" style="font-size: 0.8rem;">&copy; 2026 Aadil Diwan. Navsari, Gujarat.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
